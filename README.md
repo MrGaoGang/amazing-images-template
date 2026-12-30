@@ -1,10 +1,10 @@
 # amazing-images-template
 
-将上传照片制作成带有设计感的海报或摄影风格作品的 Skill。提供七种可复用模板，保留原照主体，并根据当前照片组织构图、色彩与文案。
+将上传照片制作成带有设计感的海报或摄影风格作品的 Skill。提供八种可复用模板，保留原照主体，并根据当前照片组织构图、色彩与文案。
 
 ## 模板与案例
 
-模板 1–5 为「海报类型」，模板 6–7 为「调色类型」，按类型分组预览并保留原编号。
+模板 1–5、8 为「海报类型」，模板 6–7 为「调色类型」，按类型分组预览并保留原编号。
 
 | 编号 | 类型 | 模板 | 效果 | 详细规则 |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | 3 | 海报类型 | 流体光栅线条雕塑双联海报 | 上半原照，下半连续柔性线条形成主体体积，低饱和油墨与大面积暖白留白 | [模板 3](references/fluid-raster-diptych.md) |
 | 4 | 海报类型 | 第二世界摄影二创海报 | 上下等高；上半忠实保留原照，下半从照片独有的视觉结构推演可互动的“第二世界” | [模板 4](references/second-world-photo-poster.md)（暂无案例） |
 | 5 | 海报类型 | 地理叠图独立杂志摄影 | 保留原始旅行照片，以透明地图图层呈现地点地理特征 | [模板 5](references/geographic-map-editorial.md) |
+| 8 | 海报类型 | 莫奈印象派电影票 | 仅限横图。上方原照，下方莫奈油画主券与复古白色副券，16:9 宣纸流水纹背景 | [模板 8](references/monet-cinema-ticket.md) |
 | 6 | 调色类型 | 局部夕照胶片纪实 | 原构图，约 10%–20% 局部夕阳照明、橙金奶油光斑与有细节的深影 | [模板 6](references/local-sunset-film-documentary.md) |
 | 7 | 调色类型 | 墨绿雾感电影纪实 | 低饱和墨绿与灰青、渐进雾感、通透深影、主体清晰与柔和散景 | [模板 7](references/moody-green-foggy-cinematic.md) |
 
@@ -58,6 +59,16 @@
 
 请查看[模板 5 规则](references/geographic-map-editorial.md)。
 
+### 模板 8：莫奈印象派电影票
+
+仅接受横向原照（宽度大于高度）。竖图和方图直接拒绝生成，请换一张横图。
+
+16:9 米白宣纸流水纹背景上，上方原照与下方票面油画逐景对应。电影票按 19 × 7 cm 比例设计，左侧 13.4 cm 为莫奈风格油画主券，右侧 5.6 cm 为印有复古英文、编号和条形码的白色副券，配齿状边缘和柔和投影。
+
+![模板 8 案例：上方为七彩丹霞横幅照片，下方为莫奈风格电影票](example/template-8.png)
+
+请查看[模板 8 规则](references/monet-cinema-ticket.md)。
+
 ### 模板 6：局部夕照胶片纪实
 
 保留原图主体、结构、构图与画幅比例，以画外极低角度夕阳仅照亮约 10%–20% 的局部区域，形成橙金色奶油光斑；其余区域自然沉入深影，保留暗部细节。采用 Leica Q3、28mm、f/5.6 与 Kodak Gold 200 的视觉风格，呈现低饱和暖色、光学柔焦、细腻颗粒和克制电影感。
@@ -79,7 +90,7 @@
 在支持 Skill 的助手中加载本目录的 [SKILL.md](SKILL.md)，并保留 `references/` 与 `example/` 目录，以便读取模板规则和展示案例。
 
 1. 上传需要处理的原照，并调用 `amazing-images-template`。
-2. 未指定模板时，助手会展示七个模板的名称、视觉说明及可用案例图片，供你选择；模板 4 暂无案例时会注明这一点。
+2. 未指定模板时，助手会展示八个模板的名称、视觉说明及可用案例图片，供你选择；模板 4 暂无案例时会注明这一点。
 3. 回复编号、模板名称或明确的风格描述；已指定模板时会展示对应案例并继续处理，无需再次确认。
 4. 可补充“无字”“使用指定标题”“保留原比例”等要求。新图使用“继续”或“同款”可沿用当前对话已确认的模板。
 
@@ -111,6 +122,7 @@
 | [references/geographic-map-editorial.md](references/geographic-map-editorial.md) | 模板 5 的地理叠图提示词、地点准确性与验收规则 |
 | [references/local-sunset-film-documentary.md](references/local-sunset-film-documentary.md) | 模板 6 的局部夕照提示词、胶片质感与验收规则 |
 | [references/moody-green-foggy-cinematic.md](references/moody-green-foggy-cinematic.md) | 模板 7 的墨绿雾感提示词、景深与验收规则 |
+| [references/monet-cinema-ticket.md](references/monet-cinema-ticket.md) | 模板 8 的票面尺寸、油画提示词与验收规则 |
 | [cases.json](cases.json) | 网站案例展示清单；映射案例文案和 `example/` 图片 |
 | [references/impasto-prompt.md](references/impasto-prompt.md) | 模板 2 的提示词组装与定向修正 |
 | [example/template-1.png](example/template-1.png) | 模板 1 案例图片 |
@@ -118,6 +130,7 @@
 | [example/template-3.png](example/template-3.png) | 模板 3 山谷河流案例图片 |
 | [example/template-6.png](example/template-6.png) | 模板 6 林间遛狗局部夕照胶片调色案例 |
 | [example/template-5.jpg](example/template-5.jpg) | 模板 5 敦煌月牙泉地理叠图案例图片 |
+| [example/template-8.png](example/template-8.png) | 模板 8 七彩丹霞电影票案例 |
 
 ## 网站案例同步
 

@@ -50,6 +50,14 @@
       "order": 7,
       "category": "color-grading",
       "originalImage": "template-7-original.jpg"
+    },
+    {
+      "id": "template-8",
+      "title": "莫奈印象派电影票｜七彩丹霞",
+      "description": "上方展示七彩丹霞横幅照片，下方票面用莫奈式笔触描绘层叠的赭红山脊与蜿蜒的山谷，白色副券配有复古英文、编号和条形码。",
+      "image": "template-8.png",
+      "order": 8,
+      "category": "poster"
     }
   ]
 }
