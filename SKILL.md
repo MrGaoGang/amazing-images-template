@@ -18,7 +18,7 @@ description: Use when 用户希望把上传照片修图、风格化或制作成�
 | 3 | 海报类型 | 流体光栅线条雕塑双联海报 | 3:4 竖版，上下等高；上半原照，下半低饱和连续柔性线场雕塑与大面积纸面留白 | [案例 3](example/template-3.png) | [模板 3](references/fluid-raster-diptych.md) |
 | 4 | 海报类型 | 第二世界摄影二创海报 | 3:4 竖版，上下等高；上半忠实原照，下半从照片独有结构推演可互动的第二世界 | 暂无案例 | [模板 4](references/second-world-photo-poster.md) |
 | 5 | 海报类型 | 地理叠图独立杂志摄影 | 保留原照与原比例，以透明地图图层呈现真实地点地理特征 | [案例 5](example/template-5.jpg) | [模板 5](references/geographic-map-editorial.md) |
-| 8 | 海报类型 | 莫奈印象派电影票 | 仅限横图。上方原照，下方莫奈油画主券与复古白色副券，16:9 宣纸流水纹背景 | [案例 8](example/template-8.png) | [模板 8](references/monet-cinema-ticket.md) |
+| 8 | 海报类型 | 莫奈印象派电影票 | 仅限横图。上方原照完整贴边，下方独立宣纸背景，留出间距后放置莫奈油画电影票 | [案例 8](example/template-8.png) | [模板 8](references/monet-cinema-ticket.md) |
 | 6 | 调色类型 | 局部夕照胶片纪实 | 原构图，约 10%–20% 局部夕阳照明、橙金奶油光斑与有细节的深影 | [案例 6](example/template-6.png) | [模板 6](references/local-sunset-film-documentary.md) |
 | 7 | 调色类型 | 墨绿雾感电影纪实 | 低饱和墨绿与灰青、渐进雾感、通透深影、主体清晰与柔和散景 | [案例 7](example/template-7.png) | [模板 7](references/moody-green-foggy-cinematic.md) |
 
